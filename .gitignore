@@ -1,0 +1,16 @@
+dataset/
+__pycache__/
+*.h5
+*.pt
+*.pth
+.env
+venv/
+.ipynb_checkpoints/
+Training/
+test_manual/
+*.keras
+Training/
+test_manual/
+*.keras
+*.h5
+Testing/
